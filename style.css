@@ -1,0 +1,72 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    /* Centraliza o conteúdo horizontalmente */
+    display: flex;
+    justify-content: center; 
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 850px; /* Mantém uma largura de folha A4 */
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    /* Garante que o container não "grude" nas bordas em telas menores */
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+h1 { color: #0056b3; margin-bottom: 5px; }
+
+h2 { color: #0056b3; border-left: 4px solid #0056b3; padding-left: 10px; }
+
+.tag {
+    background: #0056b3;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.9em;
+    margin-right: 5px;
+}
+
+.item { margin-bottom: 15px; }
+
+.periodo {
+    font-size: 0.85em;
+    color: #666;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+.links-sociais a {
+    text-decoration: none;
+    color: #0056b3;
+    font-weight: bold;
+    border: 1px solid #0056b3;
+    padding: 5px 15px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.links-sociais a:hover {
+    background: #0056b3;
+    color: white;
+}
